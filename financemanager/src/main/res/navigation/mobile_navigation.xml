@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_current_accounts">
+
+    <fragment
+        android:id="@+id/navigation_current_accounts"
+        android:name="com.financemanager.ui.accounts.CurrentAccountsFragment"
+        android:label="@string/current_accounts"
+        tools:layout="@layout/fragment_current_accounts" />
+
+    <fragment
+        android:id="@+id/navigation_savings_investments"
+        android:name="com.financemanager.ui.savings.SavingsInvestmentsFragment"
+        android:label="@string/savings_investments"
+        tools:layout="@layout/fragment_savings_investments" />
+
+    <fragment
+        android:id="@+id/navigation_debt_accounts"
+        android:name="com.financemanager.ui.debt.DebtAccountsFragment"
+        android:label="@string/debt_accounts"
+        tools:layout="@layout/fragment_debt_accounts" />
+
+    <fragment
+        android:id="@+id/navigation_summary"
+        android:name="com.financemanager.ui.summary.SummaryFragment"
+        android:label="@string/summary"
+        tools:layout="@layout/fragment_summary" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.financemanager.ui.settings.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>
