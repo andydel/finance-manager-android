@@ -14,7 +14,7 @@ class SummaryFragment : Fragment() {
     private val binding get() = _binding!!
 
     private val viewModel: SummaryViewModel by viewModels {
-        SummaryViewModelFactory()
+        SummaryViewModelFactory(requireActivity().application)
     }
 
     override fun onCreateView(

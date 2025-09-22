@@ -14,7 +14,7 @@ class SettingsFragment : Fragment() {
     private val binding get() = _binding!!
 
     private val viewModel: SettingsViewModel by viewModels {
-        SettingsViewModelFactory()
+        SettingsViewModelFactory(requireActivity().application)
     }
 
     override fun onCreateView(

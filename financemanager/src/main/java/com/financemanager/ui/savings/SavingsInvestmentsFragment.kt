@@ -15,7 +15,7 @@ class SavingsInvestmentsFragment : Fragment() {
     private val binding get() = _binding!!
 
     private val viewModel: SavingsInvestmentsViewModel by viewModels {
-        SavingsInvestmentsViewModelFactory()
+        SavingsInvestmentsViewModelFactory(requireActivity().application)
     }
 
     override fun onCreateView(

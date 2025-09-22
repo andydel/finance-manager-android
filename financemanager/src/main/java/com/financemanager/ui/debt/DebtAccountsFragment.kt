@@ -15,7 +15,7 @@ class DebtAccountsFragment : Fragment() {
     private val binding get() = _binding!!
 
     private val viewModel: DebtAccountsViewModel by viewModels {
-        DebtAccountsViewModelFactory()
+        DebtAccountsViewModelFactory(requireActivity().application)
     }
 
     override fun onCreateView(
